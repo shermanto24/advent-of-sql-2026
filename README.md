@@ -1,6 +1,7 @@
 # Advent of SQL 2026 (VisuaLeaf)
-
 My SQLite (Turso) solutions for VisuaLeaf's [Advent of SQL 2026: The Nice List Heist](https://visualeaf.com/advent-of-sql/).
+
+<img src="advent-of-sql-certificate-stefani-hermanto.png" alt="Certificate of Completion" width="500">
 
 | Day | Title | Solved |
 | --- | --- | --- |
