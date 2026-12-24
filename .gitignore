@@ -1,3 +1,5 @@
 solutions.json
 export_solutions.py
 update_readme.py
+add_emojis.py
+format_descriptions.py
